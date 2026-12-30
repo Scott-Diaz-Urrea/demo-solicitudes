@@ -1,0 +1,6 @@
+{
+  "name": "demo-solicitudes",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node pruebas.js" }
+}

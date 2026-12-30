@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solicitudes y aprobaciones · Demostración de BrainCore</title>
+<meta name="description" content="Demostración de un sistema de solicitudes: compras, reembolsos y vacaciones con su ruta de aprobación y su historial. Datos ficticios.">
+<meta name="theme-color" content="#071426">
+<meta property="og:title" content="Solicitudes y aprobaciones · Demostración de BrainCore">
+<meta property="og:description" content="Compras, reembolsos y vacaciones: quién aprobó, cuándo y qué falta. Demostración con datos ficticios.">
+<meta property="og:site_name" content="BrainCore"><meta property="og:type" content="website">
+<meta property="og:image" content="https://scott-diaz-urrea.github.io/demo-solicitudes/img/portada.jpg">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<div class="aviso">
+  <p>Demostración con datos ficticios</p>
+  <button type="button" id="reiniciar">Reiniciar demo</button>
+</div>
+
+<header class="cabecera">
+  <div class="barra">
+    <a class="marca" href="#/bandeja"><img src="img/icono.png" alt="" width="34" height="34"><span>Solicitudes</span></a>
+    <nav id="menu" aria-label="Secciones"></nav>
+    <button type="button" class="boton guia" id="iniciar-recorrido">Recorrido guiado</button>
+  </div>
+  <section class="personas" aria-labelledby="personas-titulo">
+    <div class="personas-texto">
+      <h2 id="personas-titulo">Estás viendo como</h2>
+      <p>Demostración sin clave</p>
+    </div>
+    <div id="personas" class="personas-lista"></div>
+    <button type="button" id="persona-movil" class="persona-movil" aria-haspopup="dialog"></button>
+  </section>
+</header>
+
+<main id="contenido" tabindex="-1">
+  <noscript><p class="vacio">Esta demostración necesita JavaScript para funcionar.</p></noscript>
+</main>
+
+<footer class="pie">
+  <p>Personas, montos y proveedores inventados. Lo que hagas queda solo en este navegador.</p>
+  <a href="https://scott-diaz-urrea.github.io/portafolio-profesional/">Hecho por BrainCore</a>
+</footer>
+
+<div id="mensaje" class="mensaje" role="status" aria-live="polite"></div>
+<div id="voz" class="oculto" role="status"></div>
+<section id="guia" class="dock" aria-label="Recorrido guiado" hidden></section>
+
+<dialog id="dialogo" aria-labelledby="dialogo-titulo"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
